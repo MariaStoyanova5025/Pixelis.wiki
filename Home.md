@@ -14,11 +14,11 @@ This is our app for making pixel art.
 ## Mobile/tablets:
 No support for mobile and tablets.
 
-## Browser Support
-**Chrome** 
-
 ## Example
 
 ## To Improve 
+To support larger canvases and more drawing tools.
 
 ## Authors 
+Bilyana Borisova - https://github.com/bibsis
+Maria Stoyanova - https://github.com/MariaStoyanova5025
