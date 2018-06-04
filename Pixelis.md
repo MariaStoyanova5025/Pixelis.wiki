@@ -22,9 +22,9 @@ This is our app for making pixel art.
 No support for mobile and tablets.
 
 ## Example
-![creating](https://github.com/bibsis/PPS-ELSYS-2017-softwares/blob/master/%5E441096829C9A6972DFC408B22249F13D27B598D4F652B882D2%5Epimgpsh_fullsize_distr.png?raw=true)
-
 ![](https://github.com/bibsis/PPS-ELSYS-2017-softwares/blob/master/%5E4A378C203CE7A39659B0D2E7071320F2619E2108106ACF02C5%5Epimgpsh_fullsize_distr.png?raw=true)
+
+![creating](https://github.com/bibsis/PPS-ELSYS-2017-softwares/blob/master/%5E441096829C9A6972DFC408B22249F13D27B598D4F652B882D2%5Epimgpsh_fullsize_distr.png?raw=true)
 
 ## To Improve 
 To support larger canvases and more drawing tools.
