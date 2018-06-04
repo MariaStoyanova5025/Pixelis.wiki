@@ -1,4 +1,4 @@
-**# Welcome to the Pixelis wiki!**
+** Welcome to the Pixelis wiki!**
 
 This is our app for making pixel art.
 
