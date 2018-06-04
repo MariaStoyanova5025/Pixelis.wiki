@@ -2,6 +2,8 @@
 
 This is our app for making pixel art.
 
+https://polar-scrubland-69573.herokuapp.com
+
 ## Guidelines
 * Choose the pixels of your pic(16x16);
 * Pick a color from the ColorPicker color palette;
@@ -31,4 +33,5 @@ To support larger canvases and more drawing tools.
 
 ## Authors 
 Bilyana Borisova - https://github.com/bibsis
+
 Maria Stoyanova - https://github.com/MariaStoyanova5025
