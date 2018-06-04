@@ -4,6 +4,10 @@ This is our app for making pixel art.
 
 https://polar-scrubland-69573.herokuapp.com
 
+## You can see how it works here:
+
+https://youtu.be/kgY8-8zgttE
+
 ## Guidelines
 * Choose the pixels of your pic(16x16);
 * Pick a color from the ColorPicker color palette;
